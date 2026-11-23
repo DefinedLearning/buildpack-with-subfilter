@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [unreleased] - YYYY-MM-DD
 ### Changes
 - DefinedLearning fork: nginx is compiled with `ngx_http_sub_module` enabled, for the `sub_filter` directive.
+- DefinedLearning fork: update nginx from 1.30.5 to 1.30.8 (CVE-2026-93479, CVE-2026-123007, CVE-2026-123633, CVE-2026-132779 and others).
 
 ## [1.20] - 2026-09-24
 ### Changes
